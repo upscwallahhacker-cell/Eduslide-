@@ -1,0 +1,6 @@
+{
+  "name": "EduSlide AI",
+  "description": "Elite AI-powered Presentation Platform that researches, designs, and generates professional presentations with outlines, charts, and teacher notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
